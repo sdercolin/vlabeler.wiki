@@ -23,3 +23,13 @@
 ## Save/Export
 
 ## More features that may be useful
+
+**Entry notes (star, done, tag)**
+
+**Batch edit plugins**
+
+**Sample List**
+
+**Resampler Test**
+
+**Oto Timing Test**
