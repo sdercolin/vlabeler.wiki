@@ -40,3 +40,7 @@ You can use the `Add folder as subproject for UTAU singer` plugin in `Menu` -> `
 
 As an alternative, you can also create a new project with the new folders, and
 use `Menu` -> `File` -> `Import` in the old project to import the content of the new project.
+
+### Q: I'm doing NNSVS labeling, and I want to add a new wav. How can I do that?
+
+Please create a new project with all the wav files, and merge the two projects using `Menu` -> `File` -> `Import` if you want to keep the notes (star, checks, tags) of the old project.
