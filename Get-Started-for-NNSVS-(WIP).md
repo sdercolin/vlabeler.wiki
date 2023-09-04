@@ -1,6 +1,6 @@
 # Create a project
 
-Before labelling a DiffSinger / NNSVS database using the **NNSVS Singer labeller**, make sure your file directories are set up the following way:
+Before labelling a NNSVS database using the **NNSVS Singer labeller**, make sure your file directories are set up the following way:
 
 ```
 - my_nnsvs_database
@@ -69,4 +69,6 @@ Once everything is set up, hit the **Finish** button. vLabeler should proceed to
 
 ## Limitations
 
-- `NNSVS Singer labeler` doesn't update the project file after adding new `*.wav` files to your `wav` folder. You have to re-make a project file in order to edit the new files. Edited existing `*.wav` files are updated, though.
+- `NNSVS Singer labeler` doesn't update the project file after adding new `*.wav` files to your `wav` folder. You have to re-make a project file in order to edit the new files and optionally [merge it with your older project file](https://github.com/sdercolin/vlabeler/wiki/FAQ#q-im-doing-nnsvs-labeling-and-i-want-to-add-a-new-wav-how-can-i-do-that). Edited existing `*.wav` files are updated, though.
+
+*NOTE: Output labels from this labeler can be used for DiffSinger databases. You can later convert NNSVS-style labels together with WAV files into a ready-to-train DiffSinger database using [a dataset format converter](https://github.com/UtaUtaUtau/nnsvs-db-converter).*
