@@ -12,3 +12,5 @@ For basic information and a user guide of the application, please refer to the l
 - [README（日本語）](https://github.com/sdercolin/vlabeler/blob/main/readme/README-ja.md)
 
 - [FAQ (English)](https://github.com/sdercolin/vlabeler/wiki/FAQ)
+
+- [Plugin Development (English)](https://github.com/sdercolin/vlabeler/blob/main/docs/plugin-development.md)
