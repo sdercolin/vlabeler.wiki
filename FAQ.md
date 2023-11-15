@@ -37,6 +37,7 @@ label file.
 ### Q: I'm making UTAU otos, and I want to add a new folder (pitch) to the voicebank. How can I do that?
 
 You can use the `Add folder as subproject for UTAU singer` plugin in `Menu` -> `Tools` -> `Batch Edit`.
+Note that this plugin only creates entries with the default template.
 
 As an alternative, you can also create a new project with the new folders, and
 use `Menu` -> `File` -> `Import` in the old project to import the content of the new project.
