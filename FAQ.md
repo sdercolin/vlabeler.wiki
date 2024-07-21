@@ -7,9 +7,9 @@ vLabeler provides built-in labelers for different scenarios, and you can also cr
 
 ### Q: Why does it fail when I try to create a project?
 
-In most cases, project creation is failed when the labeler cannot find any sample files in the specified directory.
+In most cases, project creation fails when the labeler cannot find any sample files in the specified directory.
 
-Please check description and settings of the labeler you are using, and make sure the sample files are in the correct
+Please check the description and settings of the labeler you are using, and make sure the sample files are in the correct
 directory.
 
 Specially, for the following labelers:
@@ -31,8 +31,7 @@ supported here.)
 
 ### Q: I edited the label file manually. How can I reload it to update my vLabeler project?
 
-Sorry, currently vLabeler does not support reloading label files. You would have to create a new project with the edited
-label file.
+You can use `Menu` -> `File` -> `Reload Label File` feature to update the project.
 
 ### Q: I'm making UTAU otos, and I want to add a new folder (pitch) to the voicebank. How can I do that?
 
