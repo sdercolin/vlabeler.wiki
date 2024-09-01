@@ -44,3 +44,7 @@ use `Menu` -> `File` -> `Import` in the old project to import the content of the
 ### Q: I'm doing NNSVS labeling, and I want to add a new wav. How can I do that?
 
 Please create a new project with all the wav files, and merge the two projects using `Menu` -> `File` -> `Import` if you want to keep the notes (star, checks, tags) of the old project.
+
+### Q: I cannot launch the app at all. What can I do?
+
+Please ensure you are using the latest stable or preview version. If it still cannot launch, please report to the auther via GitHub or Discord with logs attached. The logs are in `<user>/vLabeler/.logs`.
